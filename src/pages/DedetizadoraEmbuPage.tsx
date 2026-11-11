@@ -477,9 +477,12 @@ export const DedetizadoraEmbuPage: React.FC = () => {
                 <p className="dm-service-card__text">
                   Barulho no forro à noite, fezes, fios ou embalagens roídos e
                   marcas de passagem em muros e telhados são os sinais mais
-                  comuns. Além do controle dos roedores, a avaliação procura os
-                  pontos por onde eles estão entrando, porque é isso que evita
-                  que o problema volte.
+                  comuns. Além do controle dos roedores na{" "}
+                  <Link to="/desratizacao" className="dm-inline-link">
+                    desratização
+                  </Link>
+                  , a avaliação procura os pontos por onde eles estão entrando,
+                  porque é isso que evita que o problema volte.
                 </p>
               </div>
             </article>

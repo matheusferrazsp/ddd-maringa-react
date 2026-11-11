@@ -107,6 +107,14 @@ export const Navbar: React.FC = () => {
                 <span>Descupinização</span>
                 <ChevronRight className="w-4 h-4 text-slate-400" />
               </Link>
+              <Link
+                to="/desratizacao"
+                onClick={() => setMobileMenuOpen(false)}
+                className="navbar__mobile-sublink"
+              >
+                <span>Desratização</span>
+                <ChevronRight className="w-4 h-4 text-slate-400" />
+              </Link>
             </div>
           )}
         </div>
@@ -247,6 +255,19 @@ export const Navbar: React.FC = () => {
                   </span>
                   <span className="navbar__dropdown-item-desc">
                     Tratamento de cupim de madeira seca e cupim de solo
+                  </span>
+                </Link>
+                <Link
+                  to="/desratizacao"
+                  className="navbar__dropdown-item"
+                  role="menuitem"
+                  onClick={() => setDesktopServicesOpen(false)}
+                >
+                  <span className="navbar__dropdown-item-title">
+                    Desratização
+                  </span>
+                  <span className="navbar__dropdown-item-desc">
+                    Controle de ratos e camundongos em casas, condomínios e empresas
                   </span>
                 </Link>
               </div>

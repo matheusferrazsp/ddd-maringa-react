@@ -13,6 +13,7 @@ const ContactPage = lazy(() => import("./pages/ContactPage").then((m) => ({ defa
 const PrivacyPolicyPage = lazy(() => import("./pages/PrivacyPolicyPage").then((m) => ({ default: m.PrivacyPolicyPage })));
 const DedetizadoraEmbuPage = lazy(() => import("./pages/DedetizadoraEmbuPage").then((m) => ({ default: m.DedetizadoraEmbuPage })));
 const DescupinizacaoPage = lazy(() => import("./pages/DescupinizacaoPage").then((m) => ({ default: m.DescupinizacaoPage })));
+const DesratizacaoPage = lazy(() => import("./pages/DesratizacaoPage").then((m) => ({ default: m.DesratizacaoPage })));
 const BlogPage = lazy(() => import("./pages/BlogPage").then((m) => ({ default: m.BlogPage })));
 const BlogPostPage = lazy(() => import("./pages/BlogPostPage").then((m) => ({ default: m.BlogPostPage })));
 const CopywriterPanelPage = lazy(() => import("./pages/CopywriterPanelPage").then((m) => ({ default: m.CopywriterPanelPage })));
@@ -66,6 +67,7 @@ const AppContent: React.FC = () => {
             <Route path="/contato" element={<ContactPage />} />
             <Route path="/dedetizadora-embu-das-artes" element={<DedetizadoraEmbuPage />} />
             <Route path="/descupinizacao" element={<DescupinizacaoPage />} />
+            <Route path="/desratizacao" element={<DesratizacaoPage />} />
             <Route path="/politica-de-privacidade" element={<PrivacyPolicyPage />} />
           </Routes>
         </Suspense>

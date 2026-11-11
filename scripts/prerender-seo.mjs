@@ -313,7 +313,163 @@ const DESCUPINIZACAO_SCHEMA_JSON_LD = {
   ]
 };
 
+const DESRATIZACAO_SCHEMA_JSON_LD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://dedetizadoramaringa.com.br/#empresa",
+      "name": "Dedetizadora Maringá",
+      "url": "https://dedetizadoramaringa.com.br/",
+      "telephone": "+55-11-94072-4379",
+      "description":
+        "Empresa de controle de pragas sediada em Embu das Artes (SP): dedetização de baratas, desratização, descupinização, controle de mosquitos e percevejos e manejo de pombos e morcegos.",
+      "areaServed": [
+        { "@type": "City", "name": "Embu das Artes" },
+        { "@type": "City", "name": "Taboão da Serra" },
+        { "@type": "City", "name": "Itapecerica da Serra" },
+        { "@type": "City", "name": "Cotia" },
+        { "@type": "City", "name": "Osasco" },
+        { "@type": "City", "name": "Barueri" },
+        { "@type": "City", "name": "Carapicuíba" },
+        { "@type": "City", "name": "Santana de Parnaíba" },
+        { "@type": "City", "name": "Itapevi" },
+        { "@type": "City", "name": "Jandira" },
+        { "@type": "City", "name": "Vargem Grande Paulista" },
+        { "@type": "City", "name": "Embu-Guaçu" },
+        { "@type": "City", "name": "São Lourenço da Serra" },
+        { "@type": "City", "name": "São Paulo" }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://dedetizadoramaringa.com.br/desratizacao#servico",
+      "name": "Desratização",
+      "serviceType": "Controle de ratos e roedores",
+      "provider": {
+        "@id": "https://dedetizadoramaringa.com.br/#empresa"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Embu das Artes" },
+        { "@type": "City", "name": "Taboão da Serra" },
+        { "@type": "City", "name": "Itapecerica da Serra" },
+        { "@type": "City", "name": "Cotia" },
+        { "@type": "City", "name": "Osasco" },
+        { "@type": "City", "name": "Barueri" },
+        { "@type": "City", "name": "Carapicuíba" },
+        { "@type": "City", "name": "Santana de Parnaíba" },
+        { "@type": "City", "name": "Itapevi" },
+        { "@type": "City", "name": "Jandira" },
+        { "@type": "City", "name": "Vargem Grande Paulista" },
+        { "@type": "City", "name": "Embu-Guaçu" },
+        { "@type": "City", "name": "São Lourenço da Serra" },
+        { "@type": "City", "name": "São Paulo" }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://dedetizadoramaringa.com.br/desratizacao",
+      "url": "https://dedetizadoramaringa.com.br/desratizacao",
+      "name": "Desratização: controle de ratos | Dedetizadora Maringá",
+      "inLanguage": "pt-BR",
+      "about": {
+        "@id": "https://dedetizadoramaringa.com.br/desratizacao#servico"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Início",
+            "item": "https://dedetizadoramaringa.com.br/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Serviços",
+            "item": "https://dedetizadoramaringa.com.br/servicos"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Desratização",
+            "item": "https://dedetizadoramaringa.com.br/desratizacao"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dedetizadoramaringa.com.br/desratizacao#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quanto tempo leva para acabar com os ratos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende do tipo de roedor, do tamanho da população e de quanto o ambiente oferece abrigo e comida. Alguns casos se resolvem em uma etapa; outros pedem acompanhamento. Isso é explicado no orçamento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O rato pode morrer no forro e deixar mau cheiro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pode acontecer, principalmente quando os ratos vivem em forros e áreas de difícil acesso. É um dos pontos considerados na escolha do método e dos locais de aplicação."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "É preciso tratar o imóvel vizinho também?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ratos circulam entre imóveis. Quando a origem está no vizinho, num terreno ao lado ou na rede de esgoto, orientamos sobre os pontos de entrada a fechar e, se for o caso, sobre a conversa com o vizinho ou o condomínio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês atendem galpões, depósitos e áreas externas grandes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Atendemos galpões, depósitos, comércios e empresas, com dia e horário combinados com o responsável pelo local."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto custa uma desratização?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende do tipo de roedor, da área a tratar, do acesso aos locais onde eles estão e do tipo de imóvel. O orçamento é feito depois da inspeção no local."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que informar para pedir o orçamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Onde você viu os sinais, há quanto tempo, se há animais ou crianças no imóvel, o tipo de imóvel e o bairro. Fotos das fezes ou dos estragos ajudam a preparar a inspeção."
+          }
+        }
+      ]
+    }
+  ]
+};
+
 const routes = [
+  {
+    route: "desratizacao",
+    title: "Desratização: controle de ratos | Dedetizadora Maringá",
+    description:
+      "Desratização para casas, condomínios, comércios e galpões: ratos no forro, no telhado, no quintal e no esgoto. Empresa de Embu das Artes. Orçamento pelo WhatsApp.",
+    canonical: "https://dedetizadoramaringa.com.br/desratizacao",
+    ogTitle: "Desratização — Dedetizadora Maringá",
+    ogDescription:
+      "Controle de ratos em casas, condomínios, comércios e galpões da Grande São Paulo oeste. Orçamento pelo WhatsApp (11) 94072-4379.",
+    ogImage:
+      "https://dedetizadoramaringa.com.br/images/dedetizadora-maringa-desratizacao-inspecao-forro-og.jpg",
+    jsonLd: DESRATIZACAO_SCHEMA_JSON_LD,
+  },
   {
     route: "descupinizacao",
     title: "Descupinização: tratamento de cupins | Dedetizadora Maringá",
